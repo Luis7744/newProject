@@ -1,0 +1,40 @@
+# Dependencies
+/backend/vendor/
+/frontend/.dart_tool/
+/frontend/build/
+
+# Environment
+.env
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+backend/storage/logs/*.log
+
+# Laravel generated
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitkeep
+
+# Flutter
+/frontend/.flutter-plugins
+/frontend/.flutter-plugins-dependencies
+/frontend/pubspec.lock
